@@ -5,11 +5,10 @@ USE clinica_db;
 -- ---------------------------------------------------------------------
 -- Contas
 -- ---------------------------------------------------------------------
-CREATE USER IF NOT EXISTS 'clinica_admin'@'localhost' IDENTIFIED BY 'Admin#Clinica2026!';
+CREATE USER IF NOT EXISTS 'clinica_admin'@'localhost';
 GRANT ALL PRIVILEGES ON clinica_db.* TO 'clinica_admin'@'localhost';
 
-CREATE USER IF NOT EXISTS 'clinica_app'@'localhost' IDENTIFIED BY 'App#Clinica2026!';
-
+CREATE USER IF NOT EXISTS 'clinica_app'@'localhost';
 -- ---------------------------------------------------------------------
 -- Role da aplicação
 -- ---------------------------------------------------------------------
