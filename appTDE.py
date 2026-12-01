@@ -1,6 +1,6 @@
 """
  Interface WEB da Clínica Médica.
-CRUD completo de 3 entidades: Pacientes, Médicos e Especialidades.
+CRUD completo de 3 entidadesi: Pacientes, Médicos e Especialidades.
 
 Autor do código: Carlos Daniel Silva Barbosa
 """
@@ -39,7 +39,7 @@ def _entidade(slug: str):
 
 @app.before_request
 def _proteger_csrf():
-    """Todo POST precisa carregar o token da sessão (evita envio forjado por outro site)."""
+    """Todo POSt precisa carregar o token da sessão ."""
     if request.method == "POST":
         enviado = request.form.get("csrf", "").encode()
         esperado = session.get("csrf", "").encode()
