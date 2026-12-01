@@ -2,7 +2,7 @@
 
 --Banco de dados de uma clínica (agendamento, prontuário, prescrição, faturamento) pensado para ser consumido por um backend Python com `mysql-connector-python`.
 
--Equipe: Carlos Daniel Silva Barbosa ; Igor gabriel silva almeida pires ; Arthur Barboza de Araújo Gois
+-Equipe: Carlos Daniel Silva Barbosa ; Igor gabriel silva almeida pires ; Arthur Barboza de Araújo Gois ; Iago Lopes Martins
 
  
 
