@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<h1>Não foi possível concluir</h1>
+<div class="aviso erro">{{ mensagem }}</div>
+<a class="botao sec" href="{{ url_for('home') }}">Voltar ao início</a>
+{% endblock %}
