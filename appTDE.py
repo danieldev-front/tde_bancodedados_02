@@ -2,7 +2,7 @@
  Interface WEB da Clínica Médica.
 CRUD completo de 3 entidadesi: Pacientes, Médicos e Especialidades.
 
-Autor do código: Carlos Daniel Silva Barbosa
+Autor do código: Carlos Daniel Silva Barbosa.
 """
 from __future__ import annotations
 
