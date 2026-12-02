@@ -1,9 +1,17 @@
- --Clinica Médica — Projeto Integrador (Mysql + Python)
+# Clínica Médica — Projeto Integrador (MySQL + Python)
 
---Banco de dados de uma clínica (agendamento, prontuário, prescrição, faturamento) pensado para ser consumido por um backend Python com `mysql-connector-python`.
+## Sobre o projeto
 
--Equipe: Carlos Daniel Silva Barbosa ; Igor gabriel silva almeida pires ; Arthur Barboza de Araújo Gois ; Iago Lopes Martins
- 
+Este projeto consiste em um banco de dados para uma clínica médica, desenvolvido em MySQL e preparado para ser utilizado por uma aplicação em Python.
+
+O sistema reúne informações sobre agendamentos, prontuários, prescrições e faturamento, sendo pensado para integração com um backend Python utilizando `mysql-connector-python`.
+
+## Integrantes
+
+- Carlos Daniel Silva Barbosa
+- Igor Gabriel Silva Almeida Pires
+- Arthur Barboza de Araújo Gois
+- Iago Lopes Martins
 
 ```bash
 mysql -u root -p --default-character-set=utf8mb4 < sql/00_instalar.sql
