@@ -1,4 +1,4 @@
- --Clínica Médica — Projeto Integrador (Mysql + Python)
+ --Clinica Médica — Projeto Integrador (Mysql + Python)
 
 --Banco de dados de uma clínica (agendamento, prontuário, prescrição, faturamento) pensado para ser consumido por um backend Python com `mysql-connector-python`.
 
