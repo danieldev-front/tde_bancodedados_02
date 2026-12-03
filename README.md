@@ -70,3 +70,4 @@ estudo/demonstração: `07_consultas`, `08_indices` (EXPLAIN antes/depois), `09_
 - Os scripts com `DELIMITER` (04 e 05) são executados pelo cliente `mysql`, não pelo Python.
 
 
+Para executar a aplicação basta usar o app e conexao que estao na pasta integracao-python/src/ para funcionar corretamente, foi usado vscode para os testes então ele é recomendado, além do flask para a aplicaçao web( nao foi feito nenhum codigo no css para interface ou o visual do html)e a biblioteca `pip install -r requirements.txt` ser tambm essencial.
