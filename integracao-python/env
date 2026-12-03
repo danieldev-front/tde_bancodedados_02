@@ -1,0 +1,5 @@
+DB_HOST=localhost
+DB_PORT=3306
+DB_NAME=clinica_db
+DB_USER=clinica_app
+DB_PASSWORD=App_Nova#2026
