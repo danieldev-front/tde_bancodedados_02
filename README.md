@@ -69,6 +69,4 @@ estudo/demonstração: `07_consultas`, `08_indices` (EXPLAIN antes/depois), `09_
 - **Parâmetro OUT**: `args = cur.callproc('sp_agendar_consulta', [pac, med, esp, sala, dt, 30, 0])`; o id novo está em `args[6]`.
 - Os scripts com `DELIMITER` (04 e 05) são executados pelo cliente `mysql`, não pelo Python.
 
-- Próxima etapa
-Com a estrutura do banco, as regras de negócio e os testes definidos, a próxima etapa é desenvolver o backend Python, configurar o arquivo .env e finalizar o README do projeto.
-Depois disso, será possível testar a integração entre o banco de dados e o backend e organizar a demonstração do trabalho no GitHub.
+
