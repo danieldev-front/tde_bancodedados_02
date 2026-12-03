@@ -61,3 +61,8 @@ Outras opções do F5: **Autoteste da conexão (db.py)** e **Menu no terminal (m
 - As regras do banco (restrições e triggers) continuam valendo: CPF, CRM ou e-mail duplicado, convênio sem carteirinha etc. aparecem como mensagens amigáveis.
 - Registros com histórico (ex.: paciente com consultas) não podem ser excluídos por causa das chaves estrangeiras; nesse caso use **Editar** e marque como inativo.
 - O site escuta apenas em `127.0.0.1` (só o seu computador acessa).
+
+
+Como executar o aplicativo: voce vera o aplicativo que devera ser executado na pasta src/ junto da conexao do sql e python,
+depois execute no python com o flask para a aplicaçao web, nao foi feito nenhum codigo no css.
+
