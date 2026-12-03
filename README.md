@@ -71,3 +71,55 @@ estudo/demonstração: `07_consultas`, `08_indices` (EXPLAIN antes/depois), `09_
 
 
 Para executar a aplicação basta usar o app e conexao que estao na pasta integracao-python/src/ para funcionar corretamente, foi usado vscode para os testes então ele é recomendado, além do flask para a aplicaçao web( nao foi feito nenhum codigo no css para interface ou o visual do html)e a biblioteca `pip install -r requirements.txt` ser tambm essencial.
+
+
+
+UM DER ESCOLHIDO DO BANCO:
+
+## Diagrama Entidade-Relacionamento (DER)
+
+mermaid
+erDiagram
+    PACIENTE {
+        int id_paciente PK
+    }
+
+    SALA {
+        int id_sala PK
+    }
+
+    MEDICO_ESPECIALIDADE {
+        int id_medico PK, FK
+        int id_especialidade PK, FK
+    }
+
+    CONSULTA {
+        bigint id_consulta PK
+        int id_paciente FK
+        int id_medico FK
+        int id_especialidade FK
+        int id_sala FK
+        datetime data_hora_inicio
+        datetime data_hora_fim
+        enum status
+        enum tipo
+        decimal valor_consulta
+        varchar motivo_cancelamento
+        varchar observacoes
+        datetime criado_em
+        datetime atualizado_em
+    }
+
+    AUDITORIA_CONSULTA {
+        bigint id_auditoria PK
+        bigint id_consulta
+        enum status_anterior
+        enum status_novo
+        varchar usuario_db
+        datetime data_evento
+    }
+
+    PACIENTE ||--o{ CONSULTA : "agenda/realiza"
+    SALA ||--o{ CONSULTA : "ocupa"
+    MEDICO_ESPECIALIDADE ||--o{ CONSULTA : "atende"
+
